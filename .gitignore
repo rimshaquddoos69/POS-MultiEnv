@@ -1,0 +1,11 @@
+# Environment files (credentials)
+.env
+.env.staging
+.env.uat
+
+# Node
+node_modules/
+
+# Logs
+npm-debug.log
+yarn-error.log
